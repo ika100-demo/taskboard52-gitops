@@ -76,9 +76,7 @@ metadata:
 spec:
   generators:
   - list:
-      elements:
-      - name: taskboard52-web
-        namespace: taskboard52-prod
+      elements: []
   template:
     metadata:
       name: '{{name}}-prod'
