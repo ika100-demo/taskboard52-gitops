@@ -92,7 +92,6 @@ components:
     instances:
       dev: {}
       staging: {}
-      prod: {}
     expose:
       host: taskboard52-web
 resources:
