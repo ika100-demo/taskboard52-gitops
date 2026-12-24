@@ -1,0 +1,23 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: taskboard52-web
+  labels:
+    app: taskboard52-web
+    app.kubernetes.io/name: taskboard52-web
+    app.kubernetes.io/part-of: taskboard52
+    app.kubernetes.io/managed-by: gitops-app
+spec:
+  parentRefs:
+  - name: traefik-gateway
+    namespace: kube-system
+  hostnames:
+  - taskboard52-web.taskboard52-prod.localhost
+  rules:
+  - matches:
+    - path:
+        type: PathPrefix
+        value: /
+    backendRefs:
+    - name: taskboard52-web
+      port: 80
