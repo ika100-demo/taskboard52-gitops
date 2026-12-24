@@ -1,7 +1,7 @@
 ---
 spec_id: 001-persistent-tasks-in-postgres-with-a-web
 title: Persistent tasks in Postgres with a web task board
-status: draft
+status: approved
 priority: P1
 shape: system
 ---
@@ -66,3 +66,4 @@ As a person using the task board, I want to create a task with a title and an op
 
 - 2026-12-24 created
 - 2026-12-24 priority P1 proposed: P1: normal bug or feature
+- 2026-12-24 approved
