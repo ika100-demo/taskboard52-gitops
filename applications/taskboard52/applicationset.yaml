@@ -9,6 +9,8 @@ spec:
       elements:
       - name: taskboard52-api
         namespace: taskboard52-dev
+      - name: taskboard52-web
+        namespace: taskboard52-dev
   template:
     metadata:
       name: '{{name}}-dev'
